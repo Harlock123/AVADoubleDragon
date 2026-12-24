@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- AVADoubleDragon's icon: two fists, one in a blue sleeve and one in a red, meeting in a fist bump with a burst
+       between them, in front of a city skyline at dusk. The source of AppIcon.ico, AppIcon.png and AppIcon.icns:
+       run make-icons.sh after changing it. AppIcon-small.svg is the same picture with fewer, heavier shapes, for
+       24 px and under. -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a1a5a"/>
+      <stop offset="0.6" stop-color="#c8406a"/>
+      <stop offset="1" stop-color="#ffa050"/>
+    </linearGradient>
+    <clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="52"/></clipPath>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="52" fill="url(#sky)"/>
+  <g clip-path="url(#tile)">
+    <!-- the skyline -->
+    <path d="M0 256 V96 H26 V70 H52 V112 H72 V128 H184 V104 H204 V84 H228 V60 H256 V256 Z" fill="#1e1030"/>
+    <g fill="#ffd870">
+      <rect x="12" y="106" width="7" height="9"/><rect x="34" y="82" width="7" height="9"/><rect x="34" y="100" width="7" height="9"/>
+      <rect x="54" y="120" width="7" height="9"/><rect x="212" y="96" width="7" height="9"/><rect x="236" y="72" width="7" height="9"/>
+      <rect x="236" y="92" width="7" height="9"/><rect x="190" y="114" width="7" height="9"/>
+    </g>
+  </g>
+  <!-- the burst -->
+  <path d="M128 52 L138 84 L168 70 L152 98 L184 106 L152 116 L166 144 L138 128 L128 158 L118 128 L90 144 L104 116 L72 106 L104 98 L88 70 L118 84 Z" fill="#fff4a0" stroke="#5a2a04" stroke-width="4" stroke-linejoin="round"/>
+  <!-- the left fist, blue sleeve -->
+  <g stroke="#1a0c08" stroke-width="5" stroke-linejoin="round">
+    <rect x="-10" y="132" width="58" height="52" rx="8" fill="#2a64d8"/>
+    <rect x="42" y="124" width="76" height="68" rx="20" fill="#f0b888"/>
+    <path d="M118 140 H96 M118 158 H96 M118 176 H96" fill="none" stroke-width="4" stroke-linecap="round"/>
+    <path d="M60 124 Q76 112 94 124" fill="#f0b888"/>
+  </g>
+  <!-- the right fist, red sleeve -->
+  <g stroke="#1a0c08" stroke-width="5" stroke-linejoin="round">
+    <rect x="208" y="132" width="58" height="52" rx="8" fill="#d82a2a"/>
+    <rect x="138" y="124" width="76" height="68" rx="20" fill="#d89a6a"/>
+    <path d="M138 140 H160 M138 158 H160 M138 176 H160" fill="none" stroke-width="4" stroke-linecap="round"/>
+    <path d="M196 124 Q180 112 162 124" fill="#d89a6a"/>
+  </g>
+  <rect x="8.5" y="8.5" width="239" height="239" rx="51.5" fill="none" stroke="#ffb0c8" stroke-opacity="0.5" stroke-width="5"/>
+</svg>
